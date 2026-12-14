@@ -1,0 +1,163 @@
+GPU: NVIDIA GB10
+Generic: Pure C backend (no acceleration)
+Seed: 42
+Loading VAE...Error: required tensor encoder.down_blocks.0.resnets.0.norm1.weight not found
+Error: required tensor encoder.down_blocks.0.resnets.0.norm1.bias not found
+Error: required tensor encoder.down_blocks.0.resnets.0.norm2.weight not found
+Error: required tensor encoder.down_blocks.0.resnets.0.norm2.bias not found
+Error: required tensor encoder.down_blocks.0.resnets.1.norm1.weight not found
+Error: required tensor encoder.down_blocks.0.resnets.1.norm1.bias not found
+Error: required tensor encoder.down_blocks.0.resnets.1.norm2.weight not found
+Error: required tensor encoder.down_blocks.0.resnets.1.norm2.bias not found
+Error: required tensor encoder.down_blocks.1.resnets.0.norm1.weight not found
+Error: required tensor encoder.down_blocks.1.resnets.0.norm1.bias not found
+Error: required tensor encoder.down_blocks.1.resnets.0.norm2.weight not found
+Error: required tensor encoder.down_blocks.1.resnets.0.norm2.bias not found
+Error: required tensor encoder.down_blocks.1.resnets.1.norm1.weight not found
+Error: required tensor encoder.down_blocks.1.resnets.1.norm1.bias not found
+Error: required tensor encoder.down_blocks.1.resnets.1.norm2.weight not found
+Error: required tensor encoder.down_blocks.1.resnets.1.norm2.bias not found
+Error: required tensor encoder.down_blocks.2.resnets.0.norm1.weight not found
+Error: required tensor encoder.down_blocks.2.resnets.0.norm1.bias not found
+Error: required tensor encoder.down_blocks.2.resnets.0.norm2.weight not found
+Error: required tensor encoder.down_blocks.2.resnets.0.norm2.bias not found
+Error: required tensor encoder.down_blocks.2.resnets.1.norm1.weight not found
+Error: required tensor encoder.down_blocks.2.resnets.1.norm1.bias not found
+Error: required tensor encoder.down_blocks.2.resnets.1.norm2.weight not found
+Error: required tensor encoder.down_blocks.2.resnets.1.norm2.bias not found
+Error: required tensor encoder.down_blocks.3.resnets.0.norm1.weight not found
+Error: required tensor encoder.down_blocks.3.resnets.0.norm1.bias not found
+Error: required tensor encoder.down_blocks.3.resnets.0.norm2.weight not found
+Error: required tensor encoder.down_blocks.3.resnets.0.norm2.bias not found
+Error: required tensor encoder.down_blocks.3.resnets.1.norm1.weight not found
+Error: required tensor encoder.down_blocks.3.resnets.1.norm1.bias not found
+Error: required tensor encoder.down_blocks.3.resnets.1.norm2.weight not found
+Error: required tensor encoder.down_blocks.3.resnets.1.norm2.bias not found
+Error: required tensor encoder.down_blocks.0.downsamplers.0.conv.weight not found
+Error: required tensor encoder.down_blocks.0.downsamplers.0.conv.bias not found
+Error: required tensor encoder.down_blocks.1.downsamplers.0.conv.weight not found
+Error: required tensor encoder.down_blocks.1.downsamplers.0.conv.bias not found
+Error: required tensor encoder.down_blocks.2.downsamplers.0.conv.weight not found
+Error: required tensor encoder.down_blocks.2.downsamplers.0.conv.bias not found
+Error: required tensor encoder.mid_block.resnets.0.norm1.weight not found
+Error: required tensor encoder.mid_block.resnets.0.norm1.bias not found
+Error: required tensor encoder.mid_block.resnets.0.norm2.weight not found
+Error: required tensor encoder.mid_block.resnets.0.norm2.bias not found
+Error: required tensor encoder.mid_block.attentions.0.group_norm.weight not found
+Error: required tensor encoder.mid_block.attentions.0.group_norm.bias not found
+Error: required tensor encoder.mid_block.attentions.0.to_q.weight not found
+Error: required tensor encoder.mid_block.attentions.0.to_q.bias not found
+Error: required tensor encoder.mid_block.attentions.0.to_k.weight not found
+Error: required tensor encoder.mid_block.attentions.0.to_k.bias not found
+Error: required tensor encoder.mid_block.attentions.0.to_v.weight not found
+Error: required tensor encoder.mid_block.attentions.0.to_v.bias not found
+Error: required tensor encoder.mid_block.attentions.0.to_out.0.weight not found
+Error: required tensor encoder.mid_block.attentions.0.to_out.0.bias not found
+Error: required tensor encoder.mid_block.resnets.1.norm1.weight not found
+Error: required tensor encoder.mid_block.resnets.1.norm1.bias not found
+Error: required tensor encoder.mid_block.resnets.1.norm2.weight not found
+Error: required tensor encoder.mid_block.resnets.1.norm2.bias not found
+Error: required tensor encoder.conv_norm_out.weight not found
+Error: required tensor encoder.conv_norm_out.bias not found
+Error: required tensor decoder.mid_block.resnets.0.norm1.weight not found
+Error: required tensor decoder.mid_block.resnets.0.norm1.bias not found
+Error: required tensor decoder.mid_block.resnets.0.norm2.weight not found
+Error: required tensor decoder.mid_block.resnets.0.norm2.bias not found
+Error: required tensor decoder.mid_block.attentions.0.group_norm.weight not found
+Error: required tensor decoder.mid_block.attentions.0.group_norm.bias not found
+Error: required tensor decoder.mid_block.attentions.0.to_q.weight not found
+Error: required tensor decoder.mid_block.attentions.0.to_q.bias not found
+Error: required tensor decoder.mid_block.attentions.0.to_k.weight not found
+Error: required tensor decoder.mid_block.attentions.0.to_k.bias not found
+Error: required tensor decoder.mid_block.attentions.0.to_v.weight not found
+Error: required tensor decoder.mid_block.attentions.0.to_v.bias not found
+Error: required tensor decoder.mid_block.attentions.0.to_out.0.weight not found
+Error: required tensor decoder.mid_block.attentions.0.to_out.0.bias not found
+Error: required tensor decoder.mid_block.resnets.1.norm1.weight not found
+Error: required tensor decoder.mid_block.resnets.1.norm1.bias not found
+Error: required tensor decoder.mid_block.resnets.1.norm2.weight not found
+Error: required tensor decoder.mid_block.resnets.1.norm2.bias not found
+Error: required tensor decoder.up_blocks.0.resnets.0.norm1.weight not found
+Error: required tensor decoder.up_blocks.0.resnets.0.norm1.bias not found
+Error: required tensor decoder.up_blocks.0.resnets.0.norm2.weight not found
+Error: required tensor decoder.up_blocks.0.resnets.0.norm2.bias not found
+Error: required tensor decoder.up_blocks.0.resnets.1.norm1.weight not found
+Error: required tensor decoder.up_blocks.0.resnets.1.norm1.bias not found
+Error: required tensor decoder.up_blocks.0.resnets.1.norm2.weight not found
+Error: required tensor decoder.up_blocks.0.resnets.1.norm2.bias not found
+Error: required tensor decoder.up_blocks.0.resnets.2.norm1.weight not found
+Error: required tensor decoder.up_blocks.0.resnets.2.norm1.bias not found
+Error: required tensor decoder.up_blocks.0.resnets.2.norm2.weight not found
+Error: required tensor decoder.up_blocks.0.resnets.2.norm2.bias not found
+Error: required tensor decoder.up_blocks.1.resnets.0.norm1.weight not found
+Error: required tensor decoder.up_blocks.1.resnets.0.norm1.bias not found
+Error: required tensor decoder.up_blocks.1.resnets.0.norm2.weight not found
+Error: required tensor decoder.up_blocks.1.resnets.0.norm2.bias not found
+Error: required tensor decoder.up_blocks.1.resnets.1.norm1.weight not found
+Error: required tensor decoder.up_blocks.1.resnets.1.norm1.bias not found
+Error: required tensor decoder.up_blocks.1.resnets.1.norm2.weight not found
+Error: required tensor decoder.up_blocks.1.resnets.1.norm2.bias not found
+Error: required tensor decoder.up_blocks.1.resnets.2.norm1.weight not found
+Error: required tensor decoder.up_blocks.1.resnets.2.norm1.bias not found
+Error: required tensor decoder.up_blocks.1.resnets.2.norm2.weight not found
+Error: required tensor decoder.up_blocks.1.resnets.2.norm2.bias not found
+Error: required tensor decoder.up_blocks.2.resnets.0.norm1.weight not found
+Error: required tensor decoder.up_blocks.2.resnets.0.norm1.bias not found
+Error: required tensor decoder.up_blocks.2.resnets.0.norm2.weight not found
+Error: required tensor decoder.up_blocks.2.resnets.0.norm2.bias not found
+Error: required tensor decoder.up_blocks.2.resnets.1.norm1.weight not found
+Error: required tensor decoder.up_blocks.2.resnets.1.norm1.bias not found
+Error: required tensor decoder.up_blocks.2.resnets.1.norm2.weight not found
+Error: required tensor decoder.up_blocks.2.resnets.1.norm2.bias not found
+Error: required tensor decoder.up_blocks.2.resnets.2.norm1.weight not found
+Error: required tensor decoder.up_blocks.2.resnets.2.norm1.bias not found
+Error: required tensor decoder.up_blocks.2.resnets.2.norm2.weight not found
+Error: required tensor decoder.up_blocks.2.resnets.2.norm2.bias not found
+Error: required tensor decoder.up_blocks.3.resnets.0.norm1.weight not found
+Error: required tensor decoder.up_blocks.3.resnets.0.norm1.bias not found
+Error: required tensor decoder.up_blocks.3.resnets.0.norm2.weight not found
+Error: required tensor decoder.up_blocks.3.resnets.0.norm2.bias not found
+Error: required tensor decoder.up_blocks.3.resnets.1.norm1.weight not found
+Error: required tensor decoder.up_blocks.3.resnets.1.norm1.bias not found
+Error: required tensor decoder.up_blocks.3.resnets.1.norm2.weight not found
+Error: required tensor decoder.up_blocks.3.resnets.1.norm2.bias not found
+Error: required tensor decoder.up_blocks.3.resnets.2.norm1.weight not found
+Error: required tensor decoder.up_blocks.3.resnets.2.norm1.bias not found
+Error: required tensor decoder.up_blocks.3.resnets.2.norm2.weight not found
+Error: required tensor decoder.up_blocks.3.resnets.2.norm2.bias not found
+Error: required tensor decoder.up_blocks.0.upsamplers.0.conv.weight not found
+Error: required tensor decoder.up_blocks.0.upsamplers.0.conv.bias not found
+Error: required tensor decoder.up_blocks.1.upsamplers.0.conv.weight not found
+Error: required tensor decoder.up_blocks.1.upsamplers.0.conv.bias not found
+Error: required tensor decoder.up_blocks.2.upsamplers.0.conv.weight not found
+Error: required tensor decoder.up_blocks.2.upsamplers.0.conv.bias not found
+Error: required tensor decoder.conv_norm_out.weight not found
+Error: required tensor decoder.conv_norm_out.bias not found
+ done (0.7s)
+Model: FLUX.2-klein-base-9B v1.0 (base, 50 steps, guidance 4.0)
+
+NOTE: This model is released under a NON COMMERCIAL LICENSE.
+The output can only be used under the terms of the
+FLUX non-commercial license:
+https://huggingface.co/black-forest-labs/FLUX.2-klein-9B/blob/main/LICENSE.md
+(use --no-license-info to suppress this message)
+
+Loading Qwen3 encoder...qwen3_tokenizer_load: cannot open <model>/text_encoder/tokenizer.json
+qwen3_encoder_load: failed to load tokenizer
+ done (0.0s)
+Warning: Failed to load Qwen3 text encoder
+Loading Qwen3 encoder...qwen3_tokenizer_load: cannot open <model>/text_encoder/tokenizer.json
+qwen3_encoder_load: failed to load tokenizer
+ done (0.0s)
+Warning: Failed to load Qwen3 text encoder
+Loading FLUX.2 transformer...Error: required tensor x_embedder.weight not found
+Error: required tensor context_embedder.weight not found
+Error: required tensor time_guidance_embed.timestep_embedder.linear_1.weight not found
+Error: required tensor time_guidance_embed.timestep_embedder.linear_2.weight not found
+Error: required tensor double_stream_modulation_img.linear.weight not found
+Error: required tensor double_stream_modulation_txt.linear.weight not found
+Error: required tensor single_stream_modulation.linear.weight not found
+FLUX.2: GPU weight upload failed, using the CPU
+ done (0.1s)
+Denoising (d=double block, s=single blocks, F=final):
+  Step 1/8

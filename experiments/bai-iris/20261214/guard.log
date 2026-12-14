@@ -1,0 +1,5 @@
+GPU: NVIDIA GB10
+Generic: Pure C backend (no acceleration)
+Seed: 42
+Loading VAE...
+Error: Failed to load model: Unsupported transformer architecture: QwenImage21Transformer2DModel
