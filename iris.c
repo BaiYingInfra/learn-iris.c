@@ -263,6 +263,21 @@ static int file_exists(const char *path) {
     return stat(path, &st) == 0;
 }
 
+/* Legacy exports without a declared class still use feature detection.
+ * Never infer a Flux transformer from an unrelated model's head count. */
+static int transformer_class(const char *json, char *out, size_t capacity) {
+    const char *p = strstr(json, "\"_class_name\"");
+    if (!p) return 0;
+    p += strlen("\"_class_name\"");
+    p += strspn(p, " \t\r\n");
+    if (*p++ != ':') return 0;
+    p += strspn(p, " \t\r\n");
+    if (*p++ != '"') return 0;
+    size_t len = strcspn(p, "\"");
+    snprintf(out, capacity, "%.*s", (int)len, p);
+    return 1;
+}
+
 /* Main model loading entry point. Parses model_index.json to auto-detect
  * the model type (Flux vs Z-Image, distilled vs base), then reads
  * transformer/config.json and vae/config.json for architecture parameters
@@ -330,6 +345,19 @@ iris_ctx *iris_load_dir(const char *model_dir) {
                 if ((p = strchr(p, ':'))) joint_dim = atoi(p + 1);
             }
             if (joint_dim > 0) ctx->text_dim = joint_dim;
+
+            char arch[96];
+            if (transformer_class(buf, arch, sizeof(arch)) &&
+                strcmp(arch, "Flux2Transformer2DModel") &&
+                strcmp(arch, "Flux3Transformer2DModel") &&
+                strcmp(arch, "ZImageTransformer2DModel")) {
+                char message[160];
+                snprintf(message, sizeof(message),
+                         "Unsupported transformer architecture: %s", arch);
+                set_error(message);
+                iris_free(ctx);
+                return NULL;
+            }
 
             /* Z-Image autodetection: look for Z-Image-specific fields */
             if ((p = strstr(buf, "\"cap_feat_dim\""))) {
